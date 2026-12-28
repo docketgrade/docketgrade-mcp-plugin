@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "docketgrade": {
+      "type": "http",
+      "url": "https://docketgrade.com/api/mcp"
+    }
+  }
+}
