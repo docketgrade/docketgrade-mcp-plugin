@@ -1,5 +1,7 @@
 # DocketGrade MCP (`com.docketgrade/mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-docketgrade-docketgrade-mcp-plugin-24e02319/badge.svg)](https://www.tensorblock.co/mcp/servers/github-docketgrade-docketgrade-mcp-plugin-24e02319)
+
 **Deterministic U.S. FDA Regulatory & NIH PMC Human Clinical Trial Provenance Server for Dietary Supplements, Functional Foods, and Cosmetics (MoCRA).**
 
 Published by **[Verbatim Logic](https://verbatimlogic.com)** for **[DocketGrade](https://docketgrade.com/mcp)**.
